@@ -1,0 +1,1 @@
+You can **reboot** your Audrey in software by typing <pre>reboot</pre> at the [[Getting shell|command line]].
