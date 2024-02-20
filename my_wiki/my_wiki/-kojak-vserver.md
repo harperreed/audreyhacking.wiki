@@ -1,0 +1,1 @@
+#redirect [[/kojak/voyager.server]

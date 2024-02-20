@@ -1,0 +1,1 @@
+**More** is a common UNIX command for viewing files.  It is not included by default in the Audrey system image, but a version called **less** is part of the [[Plus pack]].  Simply type **more <filename>** to see a paged display.

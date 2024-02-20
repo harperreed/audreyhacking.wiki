@@ -1,0 +1,1 @@
+#REDIRECT [[/config/BROWSER_Favorite1_URL]]

@@ -1,0 +1,1 @@
+**[[/kojak]]/buttond** is a daemon which listens for hardware button presses and relays them on to Kojak to launch applications.  There is no known way to intercept or insert these commands, and so no way to make the hardware buttons launch any application other than their original ones.

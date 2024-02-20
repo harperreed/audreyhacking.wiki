@@ -1,0 +1,1 @@
+#REDIRECT [[Actions palette]]

@@ -1,0 +1,1 @@
+**[[/kojak]]/res** is a [[kojak]] application that handles basic system functions.  It is called by [[/kojak/go]] and always runs.  Res appears to handle all application launching through the standard Audrey tools, receiving commands from [[buttond]].  Most kojak applications require the [[pid]] of res as an argument to start correctly.

@@ -1,0 +1,1 @@
+**[[/kojak]]/boot.sh** is a secondary initialization script for [[kojak]].  This is called from [[/kojak/go]] and was used to reset the [[channels]].  This is where the [[Plus pack]] starts [[telnetd/inetd]].

@@ -1,0 +1,1 @@
+**QNX** is the name of the basic operating system that runs on the Audrey hardware.

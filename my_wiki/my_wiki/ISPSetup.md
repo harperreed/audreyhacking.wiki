@@ -1,0 +1,1 @@
+**ISPSetup** is a 3Com executable used to configure dial-up internet access.  It is no longer useful if you use a [[USB Ethernet]] adapter, as most people do.  Comment it out of [[/config/startup-main]], [[/config/rm-apps]], and [[/kojak/SystemPanel.init]] and delete the executable to reclaim 135k.

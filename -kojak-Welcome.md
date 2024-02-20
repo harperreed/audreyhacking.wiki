@@ -1,0 +1,1 @@
+**Welcome** is a 3Com executable that runs the welcome screen on initial boot.  It is no longer required, and you can delete it if you want to save some space.  Comment it out of [[/config/startup-main]], and [[/config/rm-apps]] and delete the executable.

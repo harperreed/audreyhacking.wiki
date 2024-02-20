@@ -1,0 +1,1 @@
+The [[default Audrey image]] uses a lightweight version of the [[Voyager]] web browser.

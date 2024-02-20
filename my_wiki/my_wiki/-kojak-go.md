@@ -1,0 +1,1 @@
+**[[/kojak]]/go** is [[kojak]]'s initialization script.  It is a plain shell script that configures the [[QNX]] environment for kojak and runs whatever commands are needed.  See also [[/kojak/boot.sh]], [[/config/startup-warm]], and [[/config/startup-main]].

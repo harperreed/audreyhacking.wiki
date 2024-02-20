@@ -1,0 +1,3 @@
+The **channel selector** is the knob on the front of the Audrey that allows you to select "[[channels]]" of content formatted for the Audrey.  The knob spins left or right and can also be pressed in.
+
+This functionality was originally provided by 3Com using [[Marimba]] software, but has long since been disabled.  You can re-enable your own custom channels by following the directions in the [[channels]] page.

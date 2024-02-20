@@ -1,0 +1,1 @@
+**/kojak/img/eng/config** contains the images used in Audrey's [[system panel]].

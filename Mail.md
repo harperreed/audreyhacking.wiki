@@ -1,0 +1,1 @@
+**Mail** is the email application in the [[default Audrey image]].  It is also the name for the button to the lower-left side of the screen.  You cannot remap these buttons easily.

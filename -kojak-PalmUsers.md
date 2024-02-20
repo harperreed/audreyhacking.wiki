@@ -1,0 +1,1 @@
+**PalmUsers** is the executable that configures the [[Palm]] [[hotsync]] functions in the Audrey.  If you don't use this, you can comment it out of [[/kojak/SystemPanel.init]] and [[/config/rm-apps]] and delete it to save space.  While you're at it, comment out [[hotsync_daemon]] and [[hotsync_manager]] and delete those, too.

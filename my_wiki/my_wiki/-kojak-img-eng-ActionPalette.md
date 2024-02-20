@@ -1,0 +1,1 @@
+**/kojak/img/eng/ActionPalette** contains the image files for the [[action palette]]

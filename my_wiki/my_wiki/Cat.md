@@ -1,0 +1,1 @@
+**Cat** is a basic UNIX command which will display the contents of a file on the [[shell]] terminal.  The command takes no arguments other than the name of a file.  See also [[more]] which is more useful.

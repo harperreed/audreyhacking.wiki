@@ -1,0 +1,1 @@
+**CreditCard** is a 3Com executable used to store your credit card information in an encrypted file.  It is no longer useful, as 3Com has disabled this functionality.  Comment it out of [[/config/startup-main]], [[/config/rm-apps]], and [[/kojak/SystemPanel.init]] and delete the executable to reclaim some space.

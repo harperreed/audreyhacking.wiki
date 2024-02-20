@@ -1,0 +1,1 @@
+You can take a screen shot of any graphic on the Audrey (except the [[actions palette]]) by bringing up the actions palette and tapping snapshot.  Then tap "Okay" and drag what you want to capture.  You can then save the image and email it.
